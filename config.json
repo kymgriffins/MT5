@@ -1,0 +1,15 @@
+{
+  "username": "5040004541",
+  "password": "!8IrFkYe",
+  "server": "MetaQuotes-Demo",
+  "mt5Pathway": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+  "email": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "ifairvaluegap@gmail.com",
+    "sender_password": "pyxv pjnd jftb klnz",
+    "recipient_email": [
+      "griffinskimutai@gmail.com"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+// {
+//   "username": "31942605",
+//   "password": "hltGA95##",
+//   "server": "FundedNext-Server3",
+//   "mt5Pathway": "C:\\Users\\wkimu\\AppData\\Roaming\\FundedNext MT5 Terminal\\terminal64.exe"
+// }
+{
+  "username": "5040004541",
+  "password": "!8IrFkYe",
+  "server": " MetaQuotes-Demo",
+  "mt5Pathway": "C:\\Program Files\\MetaTrader 5\\terminal64.exe"
+}
+// Name     : gr8 gr8
+// Type     : Forex Hedged USD
+// Server   : MetaQuotes-Demo
+// Login    : 5040004541
+// Password : !8IrFkYe
+// Investor : D-A6VqPz
